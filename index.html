@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Dulcería Un Mundo De Dulces | Cotizaciones y Mayoristas</title>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Configuración de Tailwind CSS -->
+    <script>
+        window.tailwind = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        dulceria: {
+                            red: '#E11D2A',
+                            darkRed: '#991B1B',
+                            yellow: '#FFD000',
+                            orange: '#FF6B00',
+                            green: '#20C997',
+                            darkGreen: '#0F766E',
+                            purple: '#9333EA',
+                            dark: '#1C1917'
+                        }
+                    }
+                }
+            }
+        };
+    </script>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Hoja de Estilos Personalizada -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-slate-900 text-amber-200 text-xs py-2.5 px-4 text-center font-semibold tracking-wide border-b border-amber-500/30">
+        <span class="text-amber-400 font-extrabold">🛒 ATENCIÓN A MAYORISTAS Y EVENTOS:</span> Solicitud de catálogo y cotizaciones directas vía WhatsApp.
+    </div>
+
+    <!-- 1. HEADER CORPORATIVO -->
+    <header class="bg-white sticky top-0 z-50 border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 py-2.5 flex flex-wrap justify-between items-center gap-3">
+            
+            <!-- Logo SVG Vectorial -->
+            <a href="#inicio" class="flex items-center space-x-3 group">
+                <svg viewBox="0 0 340 165" class="logo-dulceria-svg h-14 sm:h-16 w-auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo La Dulcería Un Mundo de Dulces">
+                    <defs>
+                        <radialGradient id="cloudGrad" cx="50%" cy="50%" r="55%">
+                            <stop offset="0%" stop-color="#FF7A00"/>
+                            <stop offset="65%" stop-color="#E11D2A"/>
+                            <stop offset="100%" stop-color="#B91C1C"/>
+                        </radialGradient>
+                        <filter id="textShadow" x="-10%" y="-10%" width="120%" height="120%">
+                            <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#7F1D1D" flood-opacity="0.65"/>
+                        </filter>
+                    </defs>
+
+                    <g fill="url(#cloudGrad)">
+                        <circle cx="170" cy="82" r="56"/>
+                        <circle cx="122" cy="86" r="42"/>
+                        <circle cx="218" cy="84" r="44"/>
+                        <circle cx="145" cy="54" r="36"/>
+                        <circle cx="196" cy="56" r="35"/>
+                        <circle cx="148" cy="112" r="34"/>
+                        <circle cx="195" cy="110" r="32"/>
+                    </g>
+                    <circle cx="135" cy="78" r="28" fill="#FB923C" opacity="0.55"/>
+                    <circle cx="205" cy="82" r="30" fill="#F97316" opacity="0.55"/>
+                    <circle cx="170" cy="72" r="34" fill="#FACC15" opacity="0.45"/>
+
+                    <polygon points="170,22 183,58 228,34 196,72 246,78 198,92 232,126 184,104 172,142 158,104 114,128 144,90 96,76 144,68 116,32 158,56" fill="#FDE047" stroke="#F59E0B" stroke-width="1.5"/>
+
+                    <g stroke="#FFFFFF" stroke-width="1.2">
+                        <ellipse cx="78" cy="36" rx="10" ry="6" transform="rotate(32 78 36)" fill="#A855F7"/>
+                        <ellipse cx="105" cy="18" rx="9" ry="5.5" transform="rotate(55 105 18)" fill="#84CC16"/>
+                        <ellipse cx="152" cy="24" rx="10" ry="6" transform="rotate(25 152 24)" fill="#FACC15"/>
+                        <ellipse cx="196" cy="20" rx="10" ry="6" transform="rotate(-48 196 20)" fill="#2563EB"/>
+                        <ellipse cx="232" cy="34" rx="9" ry="5.5" transform="rotate(-25 232 34)" fill="#84CC16"/>
+                        <ellipse cx="268" cy="60" rx="8" ry="5" transform="rotate(35 268 60)" fill="#A855F7"/>
+                        <ellipse cx="294" cy="76" rx="10" ry="6" transform="rotate(-28 294 76)" fill="#FACC15"/>
+                        <ellipse cx="318" cy="92" rx="8" ry="5" transform="rotate(20 318 92)" fill="#EF4444"/>
+                        <ellipse cx="268" cy="128" rx="7" ry="4.5" transform="rotate(75 268 128)" fill="#FACC15"/>
+                        <ellipse cx="240" cy="112" rx="9" ry="5.5" transform="rotate(58 240 112)" fill="#84CC16"/>
+                        <ellipse cx="258" cy="96" rx="10" ry="6" transform="rotate(28 258 96)" fill="#A855F7"/>
+                        <ellipse cx="196" cy="146" rx="10" ry="6" transform="rotate(35 196 146)" fill="#A855F7"/>
+                        <ellipse cx="136" cy="144" rx="10" ry="6" transform="rotate(-25 136 144)" fill="#84CC16"/>
+                        <ellipse cx="78" cy="152" rx="10" ry="6" transform="rotate(-42 78 152)" fill="#2563EB"/>
+                        <ellipse cx="42" cy="134" rx="10" ry="6" transform="rotate(-35 42 134)" fill="#FACC15"/>
+                        <ellipse cx="56" cy="94" rx="8" ry="5" transform="rotate(45 56 94)" fill="#84CC16"/>
+                        <ellipse cx="32" cy="62" rx="9" ry="5" transform="rotate(-22 32 62)" fill="#FACC15"/>
+                        <ellipse cx="102" cy="108" rx="9" ry="5.5" transform="rotate(30 102 108)" fill="#2563EB"/>
+                        <ellipse cx="136" cy="128" rx="9" ry="5.5" transform="rotate(22 136 128)" fill="#2563EB"/>
+                        <ellipse cx="176" cy="114" rx="10" ry="6" transform="rotate(35 176 114)" fill="#FEF08A"/>
+                        <ellipse cx="116" cy="48" rx="10" ry="6" transform="rotate(35 116 48)" fill="#FEF08A"/>
+                        <ellipse cx="172" cy="42" rx="9" ry="5.5" transform="rotate(25 172 42)" fill="#2563EB"/>
+                    </g>
+
+                    <g filter="url(#textShadow)">
+                        <text x="142" y="68" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-style="italic" font-size="34" fill="#FFFFFF" stroke="#B91C1C" stroke-width="4" paint-order="stroke">La</text>
+                        <text x="174" y="102" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-style="italic" font-size="38" fill="#FFFFFF" stroke="#0F766E" stroke-width="5" paint-order="stroke">Dulcería</text>
+                        <text x="174" y="102" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-style="italic" font-size="38" fill="none" stroke="#F59E0B" stroke-width="2" stroke-dasharray="18 10">Dulcería</text>
+                    </g>
+
+                    <text x="176" y="118" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-style="italic" font-size="11.5" fill="#111827" stroke="#FDE047" stroke-width="3" paint-order="stroke">Un Mundo de Dulces</text>
+                </svg>
+                <div class="flex flex-col">
+                    <span class="texto-marca-principal font-extrabold text-sm sm:text-base tracking-tight leading-none">La Dulcería</span>
+                    <span class="texto-marca-subtitulo font-extrabold text-[11px] sm:text-xs tracking-wide mt-0.5">Un Mundo De Dulces</span>
+                </div>
+            </a>
+
+            <!-- Botones de Navegación Superior -->
+            <nav class="flex flex-wrap items-center justify-center gap-2 sm:gap-4 text-xs sm:text-sm font-bold">
+                <a href="#inicio" class="bg-red-50 hover:bg-dulceria-red text-dulceria-red hover:text-white px-3.5 py-2 rounded-full transition flex items-center space-x-1.5 border border-red-100">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Inicio</span>
+                </a>
+                <a href="#quienes-somos" class="bg-amber-50 hover:bg-dulceria-orange text-amber-800 hover:text-white px-3.5 py-2 rounded-full transition flex items-center space-x-1.5 border border-amber-200">
+                    <i class="fa-solid fa-heart"></i>
+                    <span>Quiénes Somos</span>
+                </a>
+                <a href="#perfiles" class="hidden lg:inline hover:text-dulceria-red text-slate-600 transition">Tipos de Cliente</a>
+                <a href="#catalogo" class="hidden lg:inline hover:text-dulceria-red text-slate-600 transition">Catálogo</a>
+                <a href="#ubicacion" class="hidden lg:inline hover:text-dulceria-red text-slate-600 transition">Ubicación</a>
+                <a href="#cotizador" class="bg-red-600 hover:bg-red-700 text-white font-extrabold px-4 py-2 rounded-full shadow-sm transition flex items-center space-x-1.5">
+                    <i class="fa-solid fa-clipboard-list"></i>
+                    <span>Mi Solicitud (<span id="cartCountNav">0</span>)</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. BANNER PRINCIPAL (HERO) -->
+    <section id="inicio" class="bg-slate-900 text-white py-16 md:py-24 px-4 relative overflow-hidden">
+        <div class="absolute -top-24 -right-24 w-80 h-80 bg-dulceria-red/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-80 h-80 bg-dulceria-orange/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-5xl mx-auto text-center space-y-6 relative z-10">
+            <span class="inline-block bg-dulceria-yellow text-slate-950 font-extrabold text-xs px-4 py-1.5 rounded-full tracking-wider uppercase shadow-sm">
+                🍬 La Dulcería Un Mundo De Dulces
+            </span>
+            <h1 class="text-3xl sm:text-4xl md:text-6xl font-extrabold tracking-tight leading-tight text-white drop-shadow">
+                Catálogo Comercial para <span class="text-amber-300 underline decoration-orange-500 decoration-4 underline-offset-4">Mayoristas, Eventos</span> y <span class="text-emerald-300">Anchetería</span>
+            </h1>
+            <p class="text-slate-200 max-w-2xl mx-auto text-sm md:text-base leading-relaxed font-medium">
+                Explora nuestro amplio portafolio de confitería y pasabocas. Haz clic en cada categoría, ajusta con <strong class="text-dulceria-yellow">+</strong> o <strong class="text-dulceria-yellow">-</strong> las referencias que necesitas y envíalas directo a nuestro <strong class="text-dulceria-yellow">Chatbot de WhatsApp</strong> para recibir tu cotización personalizada.
+            </p>
+            <div class="pt-4 flex flex-wrap justify-center gap-4">
+                <a href="#catalogo" class="bg-dulceria-red hover:bg-red-700 text-white font-extrabold px-7 py-3.5 rounded-full text-sm transition shadow-lg">
+                    Explorar Catálogo de Productos
+                </a>
+                <a href="#cotizador" class="bg-white text-slate-900 hover:bg-dulceria-yellow font-extrabold px-7 py-3.5 rounded-full text-sm transition shadow-lg flex items-center space-x-2">
+                    <i class="fa-brands fa-whatsapp text-dulceria-green text-lg"></i>
+                    <span>Cotizar por Chatbot WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. TIPOS DE CLIENTE -->
+    <section id="perfiles" class="max-w-7xl mx-auto px-4 pt-14 pb-6">
+        <div class="text-center max-w-2xl mx-auto mb-8">
+            <span class="text-dulceria-orange font-bold text-xs uppercase tracking-widest bg-amber-50 px-3 py-1 rounded-full border border-amber-100">
+                Segmentos de Atención
+            </span>
+            <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 mt-2">
+                ¿Para qué tipo de cliente cotizas hoy?
+            </h2>
+            <p class="text-slate-500 text-xs md:text-sm mt-1">
+                Selecciona tu perfil para adaptar automáticamente los datos de tu cotización.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            <div onclick="seleccionarPerfilRapido('Mayorista')" class="tarjeta-perfil-cliente cursor-pointer bg-white p-5 rounded-2xl shadow-sm border border-slate-200 hover:border-dulceria-red transition flex items-start space-x-4 group">
+                <div class="bg-red-50 text-dulceria-red p-3 rounded-xl text-lg font-bold group-hover:bg-dulceria-red group-hover:text-white transition">
+                    <i class="fa-solid fa-store"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-slate-900 text-sm">Mayorista</h3>
+                    <p class="text-dulceria-red font-semibold text-[11px] uppercase tracking-wide mt-0.5">Enfoque: Tipo de Negocio</p>
+                    <p class="text-slate-500 text-xs mt-1">Tiendas, graneros, papelerías, cafeterías y distribuidores.</p>
+                </div>
+            </div>
+
+            <div onclick="seleccionarPerfilRapido('Anchetería')" class="tarjeta-perfil-cliente cursor-pointer bg-white p-5 rounded-2xl shadow-sm border border-slate-200 hover:border-dulceria-orange transition flex items-start space-x-4 group">
+                <div class="bg-amber-50 text-dulceria-orange p-3 rounded-xl text-lg font-bold group-hover:bg-dulceria-orange group-hover:text-white transition">
+                    <i class="fa-solid fa-basket-shopping"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-slate-900 text-sm">Anchetería</h3>
+                    <p class="text-dulceria-orange font-semibold text-[11px] uppercase tracking-wide mt-0.5">Enfoque: Presupuesto - Cantidad</p>
+                    <p class="text-slate-500 text-xs mt-1">Armado de anchetas corporativas, navideñas y fechas especiales.</p>
+                </div>
+            </div>
+
+            <div onclick="seleccionarPerfilRapido('Fiestas')" class="tarjeta-perfil-cliente cursor-pointer bg-white p-5 rounded-2xl shadow-sm border border-slate-200 hover:border-dulceria-purple transition flex items-start space-x-4 group">
+                <div class="bg-purple-50 text-dulceria-purple p-3 rounded-xl text-lg font-bold group-hover:bg-dulceria-purple group-hover:text-white transition">
+                    <i class="fa-solid fa-cake-candles"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-slate-900 text-sm">Fiestas</h3>
+                    <p class="text-dulceria-purple font-semibold text-[11px] uppercase tracking-wide mt-0.5">Enfoque: Presupuesto - Cantidad</p>
+                    <p class="text-slate-500 text-xs mt-1">Piñatas, cumpleaños infantiles, sorpresas y mesas dulces.</p>
+                </div>
+            </div>
+
+            <div onclick="seleccionarPerfilRapido('Reuniones')" class="tarjeta-perfil-cliente cursor-pointer bg-white p-5 rounded-2xl shadow-sm border border-slate-200 hover:border-dulceria-green transition flex items-start space-x-4 group">
+                <div class="bg-emerald-50 text-dulceria-green p-3 rounded-xl text-lg font-bold group-hover:bg-dulceria-green group-hover:text-white transition">
+                    <i class="fa-solid fa-champagne-glasses"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-slate-900 text-sm">Reuniones</h3>
+                    <p class="text-dulceria-darkGreen font-semibold text-[11px] uppercase tracking-wide mt-0.5">Enfoque: Presupuesto - Cantidad</p>
+                    <p class="text-slate-500 text-xs mt-1">Eventos empresariales, integraciones familiares y pasabocas.</p>
+                </div>
+            </div>
+
+            <div onclick="seleccionarPerfilRapido('Souvenirs / Recordatorios')" class="tarjeta-perfil-cliente cursor-pointer bg-white p-5 rounded-2xl shadow-sm border border-slate-200 hover:border-amber-500 transition flex items-start space-x-4 group">
+                <div class="bg-yellow-50 text-amber-600 p-3 rounded-xl text-lg font-bold group-hover:bg-amber-500 group-hover:text-white transition">
+                    <i class="fa-solid fa-ribbon"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-slate-900 text-sm">Souvenirs / Recordatorios</h3>
+                    <p class="text-amber-600 font-semibold text-[11px] uppercase tracking-wide mt-0.5">Enfoque: Presupuesto - Cantidad</p>
+                    <p class="text-slate-500 text-xs mt-1">Baby showers, primeras comuniones, grados y matrimonios.</p>
+                </div>
+            </div>
+
+            <div onclick="seleccionarPerfilRapido('Detalles / Obsequios')" class="tarjeta-perfil-cliente cursor-pointer bg-white p-5 rounded-2xl shadow-sm border border-slate-200 hover:border-rose-500 transition flex items-start space-x-4 group">
+                <div class="bg-rose-50 text-rose-600 p-3 rounded-xl text-lg font-bold group-hover:bg-rose-600 group-hover:text-white transition">
+                    <i class="fa-solid fa-gift"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-slate-900 text-sm">Detalles / Obsequios</h3>
+                    <p class="text-rose-600 font-semibold text-[11px] uppercase tracking-wide mt-0.5">Enfoque: Presupuesto - Cantidad</p>
+                    <p class="text-slate-500 text-xs mt-1">Estuches y chocolates para amor y amistad, madres y regalos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. CATÁLOGO INTERACTIVO POR CATEGORÍA -->
+    <section id="catalogo" class="max-w-7xl mx-auto px-4 py-16 flex-grow w-full">
+        <div class="text-center max-w-2xl mx-auto mb-8">
+            <span class="text-dulceria-red font-bold text-xs uppercase tracking-widest bg-red-50 px-3 py-1 rounded-full border border-red-100">
+                Catálogo Comercial • Cotización Personalizada
+            </span>
+            <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 mt-2">
+                Catálogo Interactivo por Categoría
+            </h2>
+            <p class="text-slate-500 text-sm mt-1">
+                Haz clic sobre cada categoría para desplegar sus productos y usa los botones <strong>+</strong> o <strong>-</strong> para agregarlos a tu cotización.
+            </p>
+        </div>
+
+        <!-- Buscador Rápido -->
+        <div class="max-w-lg mx-auto mb-8 relative">
+            <i class="fa-solid fa-magnifying-glass absolute left-4 top-3.5 text-slate-400 text-xs"></i>
+            <input type="text" id="buscadorProductos" onkeyup="buscarProducto()" placeholder="Buscar producto o marca (Ej. Trululu, Bon Bon Bum, Jet, De Todito, Hit, Ferrero)..." class="w-full pl-10 pr-4 py-3 bg-white border border-slate-200 rounded-full text-xs text-slate-700 shadow-sm focus:ring-2 focus:ring-dulceria-red focus:outline-none">
+        </div>
+
+        <!-- Acordeón / Desplegables de las 7 Categorías -->
+        <div id="categoriasAccordion" class="space-y-4"></div>
+    </section>
+
+    <!-- 5. COTIZADOR CON CONEXIÓN DIRECTA AL CHATBOT DE WHATSAPP -->
+    <section id="cotizador" class="bg-slate-900 text-white py-16 px-4 border-t border-slate-800">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-10">
+                <span class="text-dulceria-yellow font-bold text-xs uppercase tracking-widest bg-slate-800 px-3 py-1 rounded-full">
+                    Paso Final: Cotización Directa
+                </span>
+                <h2 class="text-2xl md:text-3xl font-extrabold mt-2">
+                    Envía tu Lista al Chatbot de WhatsApp
+                </h2>
+                <p class="text-slate-400 text-sm mt-1">
+                    Al presionar el botón, nuestro chatbot recibirá automáticamente tus datos y los productos seleccionados.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Lista de Productos Seleccionados -->
+                <div class="lg:col-span-6 bg-slate-800/80 border border-slate-700 p-6 rounded-2xl">
+                    <div class="flex justify-between items-center border-b border-slate-700 pb-3 mb-4">
+                        <h3 class="font-bold text-base flex items-center space-x-2">
+                            <i class="fa-solid fa-box-open text-dulceria-orange"></i>
+                            <span>Productos a Cotizar</span>
+                        </h3>
+                        <button type="button" onclick="vaciarCarrito()" class="text-xs text-slate-400 hover:text-red-400 transition">
+                            Limpiar Lista
+                        </button>
+                    </div>
+
+                    <div id="cartItemsList" class="divide-y divide-slate-700 max-h-72 overflow-y-auto pr-2">
+                        <p id="emptyCartMsg" class="text-slate-400 text-xs italic text-center py-10">
+                            Aún no has agregado productos. Selecciona tus favoritos del catálogo superior o envía una consulta directa.
+                        </p>
+                    </div>
+
+                    <div class="mt-4 pt-3 border-t border-slate-700 flex justify-between items-center text-xs text-slate-300">
+                        <span id="totalItemsCount">0 referencia(s) seleccionada(s)</span>
+                        <span class="text-dulceria-green font-semibold"><i class="fa-solid fa-check-circle"></i> Precios vía WhatsApp</span>
+                    </div>
+                </div>
+
+                <!-- Formulario Dinámico según Tipo de Cliente -->
+                <div class="lg:col-span-6 bg-white text-slate-800 p-6 rounded-2xl shadow-xl">
+                    <form id="whatsappForm" class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Nombre Completo o Empresa *</label>
+                            <input type="text" id="clienteNombre" required placeholder="Ej. Laura Gómez / Distribuidora El Sol" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-dulceria-red focus:outline-none">
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Ciudad / Municipio *</label>
+                                <input type="text" id="clienteCiudad" required placeholder="Ej. Bogotá, Medellín, Cali..." class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-dulceria-red focus:outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Tipo de Cliente *</label>
+                                <select id="clienteTipo" onchange="actualizarCamposPerfil()" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-dulceria-red focus:outline-none">
+                                    <option value="Mayorista">Mayorista</option>
+                                    <option value="Anchetería">Anchetería</option>
+                                    <option value="Fiestas">Fiestas</option>
+                                    <option value="Reuniones">Reuniones</option>
+                                    <option value="Souvenirs / Recordatorios">Souvenirs / Recordatorios</option>
+                                    <option value="Detalles / Obsequios">Detalles / Obsequios</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Campo Dinámico A: Solo para Mayorista -->
+                        <div id="campoMayorista">
+                            <label class="block text-xs font-bold text-dulceria-red uppercase mb-1">Tipo de Negocio *</label>
+                            <input type="text" id="tipoNegocio" placeholder="Ej. Tienda de barrio, Granero, Papelería, Cafetería..." class="w-full px-3.5 py-2.5 bg-red-50/40 border border-red-200 rounded-xl text-sm focus:ring-2 focus:ring-dulceria-red focus:outline-none">
+                        </div>
+
+                        <!-- Campos Dinámicos B: Para Otros Perfiles -->
+                        <div id="campoPresupuestoCantidad" class="hidden grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                                <label class="block text-xs font-bold text-dulceria-orange uppercase mb-1">Presupuesto Estimado *</label>
+                                <input type="text" id="presupuestoEstimado" placeholder="Ej. Entre $200.000 y $500.000" class="w-full px-3.5 py-2.5 bg-amber-50/40 border border-amber-200 rounded-xl text-sm focus:ring-2 focus:ring-dulceria-orange focus:outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-dulceria-orange uppercase mb-1">Cantidad (Personas / Und) *</label>
+                                <input type="text" id="cantidadEvento" placeholder="Ej. 50 invitados / 30 anchetas" class="w-full px-3.5 py-2.5 bg-amber-50/40 border border-amber-200 rounded-xl text-sm focus:ring-2 focus:ring-dulceria-orange focus:outline-none">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Observaciones Adicionales</label>
+                            <textarea id="clienteNotas" rows="2" placeholder="Fecha del evento, sabores preferidos o detalles de entrega..." class="w-full px-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-dulceria-red focus:outline-none"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-dulceria-green hover:bg-emerald-600 text-white font-bold py-3.5 rounded-xl text-sm shadow-lg transition flex items-center justify-center space-x-2">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>Iniciar Chat y Cotizar en WhatsApp</span>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. SECCIÓN QUIÉNES SOMOS -->
+    <section id="quienes-somos" class="bg-white py-16 px-4 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-7 space-y-4">
+                <span class="inline-flex items-center space-x-2 text-dulceria-red font-extrabold text-xs uppercase tracking-widest bg-red-50 px-3.5 py-1.5 rounded-full border border-red-100">
+                    <i class="fa-solid fa-sparkles"></i>
+                    <span>Quiénes Somos</span>
+                </span>
+                <h2 class="text-2xl md:text-4xl font-extrabold text-slate-900 leading-tight">
+                    Tu aliado más dulce para <span class="text-dulceria-red">hacer crecer tu negocio</span> y celebrar cada momento
+                </h2>
+                <p class="text-slate-600 text-sm md:text-base leading-relaxed">
+                    En <strong>La Dulcería Un Mundo De Dulces</strong> somos apasionados por llevar alegría, sabor y tradición a cada rincón de Colombia. Nos dedicamos a la distribución mayorista y al detalle de confitería, chocolatería, snacks, gomas, bombones y bebidas de las marcas líderes del mercado nacional.
+                </p>
+                <p class="text-slate-600 text-sm md:text-base leading-relaxed">
+                    Más que una distribuidora, somos el socio estratégico de tiendas, papelerías y emprendedores que buscan surtido de alta rotación, así como el aliado creativo detrás de <strong>anchetas corporativas, fiestas infantiles, reuniones empresariales, souvenirs y detalles inolvidables</strong>, adaptándonos siempre a tu presupuesto y cantidad requerida.
+                </p>
+            </div>
+            <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+                <div class="bg-red-50/70 border border-red-100 p-5 rounded-2xl text-center space-y-2">
+                    <div class="w-11 h-11 mx-auto bg-dulceria-red text-white rounded-xl flex items-center justify-center text-lg shadow-sm">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                    <h4 class="font-extrabold text-slate-900 text-sm">Abastecimiento Mayorista</h4>
+                    <p class="text-slate-600 text-xs">Surtido completo por bulto, caja y display para tu negocio.</p>
+                </div>
+                <div class="bg-amber-50/70 border border-amber-100 p-5 rounded-2xl text-center space-y-2">
+                    <div class="w-11 h-11 mx-auto bg-dulceria-orange text-white rounded-xl flex items-center justify-center text-lg shadow-sm">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h4 class="font-extrabold text-slate-900 text-sm">Eventos a la Medida</h4>
+                    <p class="text-slate-600 text-xs">Armamos tu propuesta según presupuesto y número de invitados.</p>
+                </div>
+                <div class="bg-emerald-50/70 border border-emerald-100 p-5 rounded-2xl text-center space-y-2">
+                    <div class="w-11 h-11 mx-auto bg-dulceria-green text-white rounded-xl flex items-center justify-center text-lg shadow-sm">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <h4 class="font-extrabold text-slate-900 text-sm">Marcas Originales</h4>
+                    <p class="text-slate-600 text-xs">Productos frescos y reconocidos en toda Colombia.</p>
+                </div>
+                <div class="bg-purple-50/70 border border-purple-100 p-5 rounded-2xl text-center space-y-2">
+                    <div class="w-11 h-11 mx-auto bg-dulceria-purple text-white rounded-xl flex items-center justify-center text-lg shadow-sm">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <h4 class="font-extrabold text-slate-900 text-sm">Atención Personalizada</h4>
+                    <p class="text-slate-600 text-xs">Cotización ágil y humana a través de nuestro canal directo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. UBICACIÓN Y CONTACTO DIRECTO -->
+    <section id="ubicacion" class="bg-slate-50 py-14 px-4 border-t border-slate-200">
+        <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <div class="space-y-4">
+                <span class="text-dulceria-red font-bold text-xs uppercase tracking-widest">Punto de Atención</span>
+                <h3 class="text-2xl font-extrabold text-slate-900">Ubicación y Contacto Directo</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    Visítanos o solicita tu pedido a domicilio a través de nuestro canal oficial de atención en WhatsApp.
+                </p>
+                <div class="space-y-2.5 text-sm text-slate-700 pt-2">
+                    <p class="flex items-start space-x-3">
+                        <i class="fa-solid fa-location-dot text-dulceria-red mt-1"></i>
+                        <span><strong>Dirección:</strong> Cra 14 #13-37, Local 101</span>
+                    </p>
+                    <p class="flex items-center space-x-3">
+                        <i class="fa-brands fa-whatsapp text-dulceria-green text-base"></i>
+                        <span><strong>Chatbot y Línea Directa:</strong> +57 322 645 9435</span>
+                    </p>
+                    <p class="flex items-center space-x-3">
+                        <i class="fa-solid fa-phone text-dulceria-red text-sm"></i>
+                        <span><strong>Teléfono (Fijo / Móvil):</strong> 6063354140 - 3147339752</span>
+                    </p>
+                    <p class="flex items-center space-x-3">
+                        <i class="fa-solid fa-envelope text-dulceria-orange text-sm"></i>
+                        <span><strong>Correo Electrónico:</strong> ladulceriaunmundodedulces@gmail.com</span>
+                    </p>
+                    <p class="flex items-center space-x-3">
+                        <i class="fa-solid fa-clock text-dulceria-orange"></i>
+                        <span><strong>Horario:</strong> Lunes a Sábado — 8:00 AM a 6:00 PM</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white border border-slate-200 p-6 rounded-2xl text-center space-y-4 shadow-sm">
+                <div class="w-14 h-14 bg-emerald-100 text-dulceria-green rounded-full flex items-center justify-center mx-auto text-2xl">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </div>
+                <h4 class="font-bold text-slate-900 text-base">¿Prefieres hablar directo con el Chatbot?</h4>
+                <p class="text-slate-500 text-xs">
+                    Inicia una conversación inmediata para recibir asesoría sobre disponibilidad y precios mayoristas.
+                </p>
+                <a href="https://wa.me/573226459435?text=Hola%20La%20Dulcer%C3%ADa%20Un%20Mundo%20De%20Dulces%2C%20quiero%20solicitar%20informaci%C3%B3n%20y%20cotizaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-2 bg-dulceria-green hover:bg-emerald-600 text-white font-bold px-6 py-3 rounded-full text-xs shadow transition">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span>Abrir Chat en WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Botón Flotante Chatbot WhatsApp -->
+    <a href="https://wa.me/573226459435?text=Hola%20La%20Dulcer%C3%ADa%20Un%20Mundo%20De%20Dulces%2C%20necesito%20una%20cotizaci%C3%B3n." target="_blank" rel="noopener noreferrer" aria-label="Chatbot WhatsApp" class="btn-whatsapp-flotante fixed bottom-5 right-5 z-50 px-4 py-3 rounded-full flex items-center space-x-2">
+        <i class="fa-brands fa-whatsapp text-2xl"></i>
+        <span class="text-xs font-bold hidden sm:inline">Chatbot WhatsApp</span>
+    </a>
+
+    <!-- 8. FOOTER CORPORATIVO -->
+    <footer class="bg-slate-950 text-slate-400 py-8 px-4 text-xs text-center border-t border-slate-900">
+        <div class="max-w-7xl mx-auto space-y-2">
+            <p class="text-white font-bold text-sm">La Dulcería Un Mundo De Dulces</p>
+            <p>Cra 14 #13-37, Local 101 • Directo: +57 322 645 9435 • Fijo/Móvil: 6063354140 - 3147339752</p>
+            <p>Correo: ladulceriaunmundodedulces@gmail.com</p>
+            <p class="text-slate-600 pt-2">© 2026 La Dulcería Un Mundo De Dulces. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Lógica Interactiva de Catálogo y Cotizador -->
+    <script src="app.js"></script>
+</body>
+</html>
